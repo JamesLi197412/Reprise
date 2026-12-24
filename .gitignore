@@ -1,0 +1,15 @@
+# Build outputs
+.build/
+Packages/RepriseKit/.build/
+DerivedData/
+*.xcresult
+
+# Generated local media verification fixtures (reproducible via Scripts/generate_test_fixtures.sh)
+Fixtures/
+
+# macOS & Xcode user state
+.DS_Store
+xcuserdata/
+*.xcuserstate
+*.moved-aside
+*.xcuserdatad

@@ -1,0 +1,4 @@
+module CLibMPV {
+    umbrella header "CLibMPV.h"
+    export *
+}
